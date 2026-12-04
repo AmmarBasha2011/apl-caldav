@@ -1,0 +1,20 @@
+{
+  "name": "caldav",
+  "package": "caldav",
+  "version": "1.0.0",
+  "title": "مكتبة caldav — مكتبة caldav للغة APL للغة APL",
+  "description": "مكتبة caldav للغة APL. كلمات عربية للغة APL تلف حزمة caldav.",
+  "entry": "caldav_funcs.py",
+  "license": "PSF-2.0",
+  "python": ">=3.9",
+  "requires": [
+    "caldav"
+  ],
+  "libraries": [],
+  "keywords": [
+    "apl",
+    "arabic",
+    "caldav"
+  ],
+  "homepage": "https://github.com/AmmarBasha2011/apl-caldav"
+}
