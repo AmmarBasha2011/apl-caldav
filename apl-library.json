@@ -3,7 +3,7 @@
  "package": "caldav",
  "version": "1.0.0",
  "title": "مكتبة caldav للغة APL",
- "description": "مكتبة caldav للغة APL. كلمات عربية للغة APL تلف حزمة caldav.",
+ "description": "عميل CalDAV للتقويم بأسماء عربية: المهام، والمصادقة، وطلبات الخادم.",
  "entry": "caldav_funcs.py",
  "license": "PSF-2.0",
  "python": ">=3.9",
